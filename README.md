@@ -60,12 +60,12 @@ More on [mosabbir.tech](https://mosabbir.tech).
 
 <div align="center">
 
-<img height="160" src="https://streak-stats.demolab.com?user=Md-Mosabbir&hide_border=true&theme=default" alt="Streak" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Md-Mosabbir&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img height="160" src="https://streak-stats.demolab.com?user=Md-Mosabbir&hide_border=true&theme=github-dark-blue" alt="Streak" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Md-Mosabbir&hide_border=true&theme=github-compact" width="95%" alt="Activity graph" />
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="48%" alt="Stats" />
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="48%" alt="Top languages" />
 
 </div>
 
