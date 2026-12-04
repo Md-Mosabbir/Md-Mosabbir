@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&center=true&vCenter=true&width=640&lines=I+turn+client+problems+into+working+software;Full-stack+at+Chatpoka%2C+CSE+student+at+NSU;I+like+3D+on+the+web%2C+shaders+and+clean+backends;Also+I+can+solve+a+Rubik%27s+Cube+fast+enough+to+show+off" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&lines=I+turn+client+problems+into+working+software;Full-stack+at+Chatpoka%2C+CSE+student+at+NSU;I+like+3D+on+the+web%2C+shaders+and+clean+backends;Also+I+can+solve+a+Rubik%27s+Cube+fast+enough+to+show+off" alt="Typing intro" />
 </a>
 
 <br/>
