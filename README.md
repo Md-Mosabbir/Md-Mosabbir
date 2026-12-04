@@ -10,8 +10,8 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mosabbir.tech-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mosabbir.tech)
 [![Chatpoka](https://img.shields.io/badge/Work-Chatpoka-8957e5?style=for-the-badge&logo=rocket&logoColor=white)](https://chatpoka.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/YOUR-HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mosabbir-khan-867b641a5/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mister_code.76/)
 
 </div>
 
